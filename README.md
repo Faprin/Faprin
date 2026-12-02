@@ -40,7 +40,7 @@ desde el modelo hasta su puesta en producción.
 
 <h3>Stack</h3>
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,java,cpp,cs,ts,spring,postgres,docker,kubernetes,angular,astro,tailwind&perline=7" alt="Python, PyTorch, scikit-learn, Java, C++, C#, TypeScript, Spring, PostgreSQL, Docker, Keras, Angular, Astro, Tailwind CSS" />
+<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,java,cpp,cs,ts,spring,postgres,docker,keras,angular,astro,tailwind&perline=7" alt="Python, PyTorch, scikit-learn, Java, C++, C#, TypeScript, Spring, PostgreSQL, Docker, Keras, Angular, Astro, Tailwind CSS" />
 
 <br><br>
 
