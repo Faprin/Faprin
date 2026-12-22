@@ -26,7 +26,7 @@ desde el modelo hasta su puesta en producción.
 <table>
   <tr>
     <td align="center" width="50%">
-      <b>Traza</b><br><br>
+      <b>alzado.</b><br><br>
       <sub>Plataforma B2B de inteligencia artificial que evalúa la viabilidad urbanística de una parcela a partir del planeamiento municipal. Dirigida a ayuntamientos, promotoras y estudios de arquitectura.</sub>
     </td>
     <td align="center" width="50%">
